@@ -1,0 +1,95 @@
+nav {
+    background-color: #000000;
+}
+
+section#jumbotron {
+    background-image: url(../asset_tugas/jumbotron.jpg);
+    background-repeat: no-repeat;
+    height: 100vh;
+    background-size: cover;
+}
+
+.judul-jumbotron {
+    font-size: 4rem;
+    max-width: 50rem;
+}
+
+.form-email {
+    border: 1px solid gray;
+    width: 15rem;
+    border-radius: 5px;
+    height: 2.4rem;
+    padding: 0.7rem;
+    color: white;
+}
+
+.card-review {
+    background-color: #2a2a2a;
+}
+
+.bg-film {
+    background-color: #831010;
+}
+
+.card-film {
+    background-color: #000000;
+    color: #FFFFFF;
+    border: 0;
+    height: 50rem;
+}
+
+.txt-released {
+    color: gray;
+}
+
+.txt-duration {
+    font-size: 0.8rem;
+    font-weight: bold;
+}
+
+.txt-genre {
+    font-weight: bold;
+    padding: 1px 4px;
+    border-radius: 5px;
+    background-color: gray;
+    color: white;
+    font-size: 0.8rem;
+}
+
+.txt-ds {
+    border: 1px solid white;
+    padding: 1px 5px;
+    border-radius: 5px;
+    font-size: 0.8rem;
+    font-weight: bold;
+}
+
+.txt-languages {
+    font-size: 0.9rem;
+    font-weight: bold;
+}
+
+.txt-isi-languages {
+    font-size: 0.7rem;
+    border-radius: 5px;
+    background-color: #00d0ff;
+    color: #000000;
+    padding: 2px;
+    font-weight: bold;
+}
+
+.img-film {
+    height: 35rem;
+}
+
+.txt-title {
+    color: #831010;
+}
+
+footer {
+    background: #000000;
+}
+
+.bg-reviews {
+    background-color: #1a1a1a;
+}
